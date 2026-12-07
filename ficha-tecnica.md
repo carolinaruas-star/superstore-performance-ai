@@ -167,5 +167,5 @@ A diretoria carece de evidências numéricas integradas para responder por que o
 - **Processamento e Análise:** Google Colab (Python — `pandas`, `numpy`, `matplotlib`, `seaborn`)
 - **Consultoria Analítica e Documentação:** Agente Gem (Gemini) + Gemini no Colab para apoio operacional de código
 - **Visualização:** Python (`matplotlib` e `seaborn`)
-- **Link do Notebook (Google Colab):** `[Inserir link compartilhável]`
-- **Link/Arquivo da Ficha Técnica:** `[Inserir link do repositório / documento]`
+- **Link do Notebook (Google Colab):** [superstore_performance_analysis.ipynb](https://github.com/carolinaruas-star/superstore-performance-ai/blob/main/superstore_performance_analysis.ipynb)
+- **Link/Arquivo da Ficha Técnica:** [ficha-tecnica.md](https://github.com/carolinaruas-star/superstore-performance-ai/blob/main/ficha-tecnica.md)
